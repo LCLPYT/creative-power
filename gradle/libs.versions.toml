@@ -1,16 +1,16 @@
 [versions]
-minecraft = "26.3"
-fabric-api = "0.160.5+26.3"
-fabric-loader = "0.19.5"
-fabric-loom = "1.17-SNAPSHOT"
-gradle-build-tools = "1.7.0"
+minecraft = "26.4"
+fabric-api = "0.169.4+26.4"
+fabric-loader = "0.20.1"
+fabric-loom = "1.19-SNAPSHOT"
+gradle-build-tools = "1.8.0"
 java = "25"
-cloth-config = "26.3.158"
-modmenu = "21.0.0-beta.1"
+cloth-config = "26.4.173"
+modmenu = "22.0.0-rc.3"
 jsr305 = "3.0.2"
-org-json = "20231013"
+org-json = "20261213"
 json-config4j = "1.0.0"
-junit-jupiter = "5.9.0"
+junit-jupiter = "5.14.5"
 
 [plugins]
 fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
